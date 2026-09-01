@@ -1,0 +1,12 @@
+Source: ros-lyrical-simple-term-menu-vendor
+Section: misc
+Priority: optional
+Maintainer: "rkreinin" <rkreinin@clearpathrobotics.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-python, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-ros-workspace
+Homepage: https://index.ros.org/p/simple_term_menu_vendor/#lyrical
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-simple-term-menu-vendor
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-ros-workspace
+Description: A Python package which creates simple interactive menus on the command line.
